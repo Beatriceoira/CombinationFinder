@@ -1,0 +1,14 @@
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\bin\Debug\net8.0\CombinationFinder.exe
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\bin\Debug\net8.0\CombinationFinder.deps.json
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\bin\Debug\net8.0\CombinationFinder.runtimeconfig.json
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\bin\Debug\net8.0\CombinationFinder.dll
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\bin\Debug\net8.0\CombinationFinder.pdb
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.AssemblyInfoInputs.cache
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.AssemblyInfo.cs
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.csproj.CoreCompileInputs.cache
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.dll
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\refint\CombinationFinder.dll
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.pdb
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\CombinationFinder.genruntimeconfig.cache
+C:\Users\biank\source\repos\CombinationFinder\CombinationFinder\obj\Debug\net8.0\ref\CombinationFinder.dll
